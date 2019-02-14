@@ -164,10 +164,21 @@ As a borrower of books, I want to view a list of books I have requested, each bo
 |Use Case Name | View Requested Books
 |Participating Actors | Borrower
 |Goal | View the books that have already been requested
-|Trigger | 
-|Precondition | 
-|Postcondition | 
-|Basic Flow |
+|Trigger | From the borrower tab, click the "Requested books" button
+|Precondition | Logged into the app
+|Postcondition | A list of requested books, along with the description and owner username is displayed
+
+US 04.03.01
+As an owner, I want to be notified of a request to borrow my books so that other users aren't kept waiting
+---|---|
+|Use Case Name | Request Notification
+|Participating Actors | Owner, Borrower
+|Goal | Receive a notification that one of the owner's books was requested to be borrowed
+|Trigger | Borrower sends a request to borrow the book
+|Precondition | Owner logs in to the app
+|Postcondition | A notification pops up that a user wants to borrow the book
+
+
 
 
 
