@@ -1,3 +1,27 @@
+US "Wow" Feature 1
+As an advertiser, I want to be able to advertise my company on your app so that the company I represent can gain more traffic.
+---|---|
+|Use Case Name | Advertise Company
+|Participating Actors | Advertiser, User
+|Goal | Show an ad while the app is running
+|Trigger | Upon starting the app
+|Precondition | User starts the app
+|Postcondition | The user will see an ad as the app starts
+|Basic Flow | 1) The user starts the app <br> 2) The user will see an ad 
+
+US "Wow" Feature 2
+As an advertiser, I want to be able to access an exclusive screen for my advertisements so that I can modify my ad.
+---|---|
+|Use Case Name | Modify Advertisement
+|Participating Actors | Advertiser
+|Goal | Edit ad
+|Trigger | Clicking on the button exclusive to advertisers only
+|Precondition | Logged in to an advertiser account
+|Postcondition | The ad will be changed according to the advertiser's need
+|Basic Flow | 1) Log in to the advertiser account <br> 2) Touch the advertiser menu button <br> 3) Edit details
+
+
+
 US 01.01.01
 As an owner of books, I want to be able to store the books I own on the app so I can keep track of them and have them available for anyone who wishes to borrow them.
 ---|---|
@@ -7,7 +31,7 @@ As an owner of books, I want to be able to store the books I own on the app so I
 |Trigger | Owner clicks the add book button|
 |Precondition | Logged in, must have a book to add in|
 |Postcondition | Book is added|
-|Basic Flow |1) The user logs in to the app <br> 2) The user clicks on the add book button <br> 3) The user picks between adding the book by camera(scanning) or manually entering the details to search for a book <br> 4) If a book is not found, an error is returned and the user is sent back to the search screen
+
 
 
 US 01.02.01
@@ -19,7 +43,7 @@ As an owner of a book, I want to be able to have the description of the book gen
 |Trigger | Owner chooses ISBN Scanner
 |Precondition | Owner has a working camera and a book with an ISBN code on it
 |Postcondition | The barcode is scanned and returns the description of the book that is scanned
-|Basic Flow | 1) The owner logs into the app <br> 2) The owner clicks the add book button <br> 3) the Owner chooses to scan <br> 3) The book is scanned and a description of the book is presented in a new window
+
 
 
 US 01.03.01
