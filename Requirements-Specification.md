@@ -97,6 +97,37 @@ As an owner of books, I want to delete a book from my books because I don't want
 |Precondition | The book to delete exists as the Owners book, not a borrowed book
 |Postcondition | The book is deleted from the Owner's app
 
+US 02.01.01
+As a user of the app, I want an account with a unique username and my contact information so that my books and data is still available the next time I open the app and I don't need to re-enter it.
+---|---|
+|Use Case Name |  Create account
+|Participating Actors | User
+|Goal | Create an account
+|Trigger | Clicking create account button
+|Precondition | App installed
+|Postcondition | User account created, able to log in using unique username and password
+
+
+US 02.02.01
+As a user of the app, I want to be able to edit my contact information so that I can keep my personal information up to date
+---|---|
+|Use Case Name | Edit Contact Info
+|Participating Actors | User
+|Goal | To edit and save the user's contact information
+|Trigger | Clicking edit details when viewing profile
+|Precondition | The user is logged in
+|Postcondition | The user's contact information is edited
+
+US 02.03.01
+As a user of the app, I want to be able to search for other users and view their profiles so that I can keep up with other users
+---|---|
+|Use Case Name | Find User
+|Participating Actors | User
+|Goal | Viewing another user's profile
+|Trigger | Entering a username in the search bar
+|Precondition | Signed in to the app
+|Postcondition | A screen with another user's information
+
 
 
 
