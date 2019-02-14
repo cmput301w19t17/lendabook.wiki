@@ -119,14 +119,65 @@ As a user of the app, I want to be able to edit my contact information so that I
 |Postcondition | The user's contact information is edited
 
 US 02.03.01
-As a user of the app, I want to be able to search for other users and view their profiles so that I can keep up with other users
+As a user of the app, I want to be able to view another user's profile so that I can keep up with other users
 ---|---|
-|Use Case Name | Find User
+|Use Case Name | View User Profile
 |Participating Actors | User
 |Goal | Viewing another user's profile
-|Trigger | Entering a username in the search bar
+|Trigger | Clicking another user's name
 |Precondition | Signed in to the app
 |Postcondition | A screen with another user's information
+
+US 03.01.01
+As a borrower of books, I want to be able to search for available books by keyword so that I can borrow them
+---|---|
+|Use Case Name | Search for Books
+|Participating Actors | User
+|Goal | Find a book by keyword
+|Trigger | Entering a phrase in the search bar
+|Precondition | Signed in to the app
+|Postcondition | A list of available books confined to the keyword and availability pops up
+
+US 03.02.01
+As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status so that I can have a clear idea of who I'm borrowing from and insight into the book
+---|---|
+|Use Case Name | View Details from Search
+|Participating Actors | User
+|Goal | See details about returned books from a search query
+|Trigger | Searching for a book using a keyword
+|Precondition | User searches for a book, user is signed in
+|Postcondition | The results from the search show the book's description, the owner's username, and the current status
+
+US 04.01.01
+As a borrower of books, I want to request a book that is not currently accepted or borrowed so that I can read it.
+---|---|
+|Use Case Name | Borrow Book
+|Participating Actors | Borrower
+|Goal | Borrow an available book
+|Trigger | Click the "request  to borrow" button
+|Precondition | The book is not accepted or borrowed status
+|Postcondition | The user has sent a request to the owner to borrow the book
+
+US 04.02.01
+As a borrower of books, I want to view a list of books I have requested, each book with its description, and owner username so that I can check what I've requested and from who.
+---|---|
+|Use Case Name | View Requested Books
+|Participating Actors | Borrower
+|Goal | View the books that have already been requested
+|Trigger | 
+|Precondition | 
+|Postcondition | 
+|Basic Flow |
+
+
+
+
+
+
+
+
+
+
 
 
 
