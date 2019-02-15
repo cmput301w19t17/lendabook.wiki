@@ -7,7 +7,7 @@ See current ads (2).
 Click add ad button main screen (2).
 Enter ad information (4).
 
-requestion a book
+requesting a book
 Login (1).
 See summary of account on main screen (2).
 Click borrow (2).
