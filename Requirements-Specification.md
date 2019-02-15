@@ -170,7 +170,7 @@ US 09.01.01
 As an owner, I want to specify geolocation on a map of where to receive a book when I accept a request on the book so the user can locate the exchange place with ease.
 
 US 09.02.01
-As a borrower, I want to view the geolocation of where to receive a book I will be borrowing so I can access the location with ease and avoiding ambivalence between user and borrower.
+As a borrower, I want to view the geolocation of where to receive a book I will be borrowing so I can access the location with ease and avoiding ambivalence between owner and borrower.
 
 
 
