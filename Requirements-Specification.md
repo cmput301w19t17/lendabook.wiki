@@ -252,7 +252,7 @@ As a borrower, I want to receive an accepted book by scanning the book ISBN code
 ---|---|
 |Use Case Name | Verify Book Has Been Accepted by Scanning ISBN
 |Participating Actors | Borrower
-|Goal | Recieve accepted book by scanning the ISBN
+|Goal | Receive accepted book by scanning the ISBN
 |Trigger | Borrower wants to receive the accepted book
 |Precondition | Borrower request has been accepted
 |Postcondition | Borrower receives accepted book by scanning the ISBN
@@ -284,9 +284,9 @@ As a borrower, I want to hand over a book I borrowed by scanning the book ISBN c
 US 07.02.01
 As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available so I can get my book back and decide whether to make it available for other users to borrow
 ---|---|
-|Use Case Name | Recieve returned book
+|Use Case Name | Receive returned book
 |Participating Actors | Owner
-|Goal | Recieve a returned book by scanning ISBN code and confirm availability
+|Goal | Receive a returned book by scanning ISBN code and confirm availability
 |Trigger | Owner wants to receive a returned book
 |Precondition | Owner has a book that they have lent
 |Postcondition | Owner receives a returned book by scanning the book ISBN and confirms it available
