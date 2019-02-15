@@ -19,11 +19,14 @@ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLI
 
 **Glossary**
 
-ISBN - An ISBN is an International Standard Book Number<sup>5</sup> <br>
+ISBN - An ISBN is an International Standard Book Number<sup>5</sup> This number uniquely identifies a book. <br>
 Borrower - A person or organization that takes and uses something belonging to someone else with the intention of returning it.<sup>6</sup> In the context of our application, a borrower will be borrowing books <br>
 Owner - A person who owns something.<sup>6</sup> In the context of our application, this is someone who owns books to lend to borrowers.<br>
 User - A person who uses or operates something.<sup>6</sup> In the context of our application, a user is both a borrower and an owner <br>
 Advertiser - a person or company that advertises a product, service, or event.<sup>6</sup> <br>
+Geolocation - The process or technique of identifying the geographical location of a person or device by means of digital information processed via the Internet. <sup>6</sup> <br>
+Profile - A short article giving a description of a person or organization.<sup>6</sup> <br>
+Keyword - A word or concept of great significance. <sup>6</sup> <br>
 
 
 
