@@ -7,12 +7,15 @@ As an owner, I want to add a book in my books, each denoted with a clear, suitab
 **Story point: 1**   
 **Status: Not Started**
 
-US 01.02.01
-As an owner, I want the book description by scanning it off the book (at least the ISBN).
+US 01.02.01  
+As an owner, I want the book description by scanning it off the book (at least the ISBN).  
+**Story point: 2**   
+**Status: Not Started**  
 
-
-US 01.03.01
-As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed.
+US 01.03.01  
+As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed.  
+**Story point: 1**   
+**Status: Not Started**   
 
 US 01.04.01
 As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers.
