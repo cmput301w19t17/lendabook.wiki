@@ -27,6 +27,8 @@ Advertiser - a person or company that advertises a product, service, or event.<s
 Geolocation - The process or technique of identifying the geographical location of a person or device by means of digital information processed via the Internet. <sup>6</sup> <br>
 Profile - A short article giving a description of a person or organization.<sup>6</sup> <br>
 Keyword - A word or concept of great significance. <sup>6</sup> <br>
+Scan - Cause (a surface, object, or part of the body) to be traversed by a detector. <sup>6</sup> In the context of our application, scanning refers to using the phone's camera as a detector. <br>
+Status - The situation at a particular time during a process. <sup>6</sup> In the context of our application, a book's status tells the user the availability of the book.
 
 
 
