@@ -5,3 +5,28 @@ Permission is hereby granted, free of charge, to any person obtaining a copy of 
 The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+
+
+**Useful Informational References**
+1) https://www.goodreads.com <br>
+2) https://www.goodreads.com/api <br>
+3) https://play.google.com/store/apps/details?id=com.goodreads&hl=en_CA <br>
+4) https://developers.google.com/books/ <br>
+5) https://www.isbn-international.org/content/what-isbn <br>
+6) https://www.oxforddictionaries.com/ <br>
+
+
+**Glossary**
+
+ISBN - An ISBN is an International Standard Book Number<sup>5</sup> <br>
+Borrower - A person or organization that takes and uses something belonging to someone else with the intention of returning it.<sup>6</sup> In the context of our application, a borrower will be borrowing books <br>
+Owner - A person who owns something.<sup>6</sup> In the context of our application, this is someone who owns books to lend to borrowers.<br>
+User - A person who uses or operates something.<sup>6</sup> In the context of our application, a user is both a borrower and an owner <br>
+Advertiser - a person or company that advertises a product, service, or event.<sup>6</sup> <br>
+
+
+
+
+
+
