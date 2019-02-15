@@ -28,7 +28,7 @@ Geolocation - The process or technique of identifying the geographical location 
 Profile - A short article giving a description of a person or organization.<sup>6</sup> <br><br>
 Keyword - A word or concept of great significance. <sup>6</sup> <br><br>
 Scan - Cause (a surface, object, or part of the body) to be traversed by a detector. <sup>6</sup> In the context of our application, scanning refers to using the phone's camera as a detector. <br><br>
-Status - The situation at a particular time during a process. <sup>6</sup> In the context of our application, a book's status tells the user the availability of the book.
+Status - The situation at a particular time during a process. <sup>6</sup> In the context of our application, the status of a book tells the user the availability of the book.
 
 
 
