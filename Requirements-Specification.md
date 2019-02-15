@@ -263,11 +263,33 @@ As a borrower, I want to view a list of books I am borrowing, each book with its
 ---|---|
 |Use Case Name | View List of Books I am borrowing
 |Participating Actors | Borrower
-|Goal | View list of books I am borrowing with description of the book and the owner username
+|Goal | View list of books I am borrowing with a description of the book and the owner username
 |Trigger | Borrower wants to view the list of books they are currently borrowing
 |Precondition | Borrower has books that he/she is borrowing
 |Postcondition | Borrower can view books they're borrowing with the books description and owner's username
 
+
+US 07.01.01
+As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available so it can allow other users to borrow it
+---|---|
+|Use Case Name | Hand over a book borrowed
+|Participating Actors | Borrower
+|Goal | Hand over a book borrowed to its rightful owner
+|Trigger | Borrower wants to hand over a book he/she borrowed
+|Precondition | Borrower has books that he/she has borrowed
+|Postcondition | Borrowers can hand over a book they borrowed by scanning the book ISBN and denote the book as available
+
+
+
+US 07.02.01
+As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available so I can get my book back and decide whether to make it available for other users to borrow
+---|---|
+|Use Case Name | Recieve returned book
+|Participating Actors | Owner
+|Goal | Recieve a returned book by scanning ISBN code and confirm availability
+|Trigger | Owner wants to receive a returned book
+|Precondition | Owner has a book that they have lent
+|Postcondition | Owner receives a returned book by scanning the book ISBN and confirms it available
 
 
 
