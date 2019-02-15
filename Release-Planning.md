@@ -1,7 +1,8 @@
-## We will use the linear scale (1,2,3,4,5) to estimate the importance of the user story with "1" being a major story and "5" being a minor story.
+## We will use the linear scale (1,2,3) to estimate the importance of the user story with "1" being a major story and "3" being a minor story.
 
 ###  Project Part 4:
 
+Accepting
 US 01.01.01  
 As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN).   
 **Story point: 1**   
@@ -9,7 +10,7 @@ As an owner, I want to add a book in my books, each denoted with a clear, suitab
 
 US 01.02.01  
 As an owner, I want the book description by scanning it off the book (at least the ISBN).  
-**Story point: 2**   
+**Story point: 1**   
 **Status: Not Started**  
 
 US 01.03.01  
@@ -37,30 +38,26 @@ As an owner, I want to delete a book in my books.
 **Story point: 1**   
 **Status: Not Started**  
 
+User profile
+
 US 02.01.01  
 As an owner or borrower, I want a profile with a unique username and my contact information.  
 **Story point: 1**   
 **Status: Not Started**
 
-US 02.02.01
-As an owner or borrower, I want to edit the contact information in my profile.  
-**Story point: 1**   
-**Status: Not Started**  
-
-US 02.03.01  
-As an owner or borrower, I want to retrieve and show the profile of a presented username.  
-**Story point: 2**   
-**Status: Not Started**
+Searching
 
 US 03.01.01  
 As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords.  
-**Story point: 2**   
+**Story point: 1**   
 **Status: Not Started**
 
 US 03.02.01  
 As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status.  
 **Story point: 1**     
 **Status: Not Started**  
+
+Requesting
 
 US 04.01.01  
 As a borrower, I want to request a book that is not currently accepted or borrowed.  
@@ -81,6 +78,22 @@ US 04.04.01
 As an owner, I want to view all the requests on one of my books.  
 **Story point: 1**   
 **Status: Not Started**  
+
+### Project Part 5:
+
+User profile
+
+US 02.02.01
+As an owner or borrower, I want to edit the contact information in my profile.  
+**Story point: 1**   
+**Status: Not Started**  
+
+US 02.03.01  
+As an owner or borrower, I want to retrieve and show the profile of a presented username.  
+**Story point: 2**   
+**Status: Not Started**
+
+
 
 US 05.01.01  
 As an owner, I want to accept a request on one of my books. (Any other requests are declined.)  
@@ -160,4 +173,6 @@ As an advertiser, I want to be able to advertise my company on your app so that 
 US "Wow" Feature 2  
 As an advertiser, I want to be able to access an exclusive screen for my advertisements so that I can modify my ad and set the target audience.  
 **Story point: 1**   
-**Status: Not Started**  
+**Status: Not Started** 
+
+ 
