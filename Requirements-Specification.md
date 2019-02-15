@@ -8,6 +8,7 @@ As an advertiser, I want to be able to advertise my company on your app so that 
 |Precondition | User starts the app, meets the targeted demographic
 |Postcondition | The user will see an ad as they log in
 |Basic Flow | 1) The user starts the app <br> 2) The user enters in valid login credentials and is redirected to the main page <br> 3) Upon being redirected an ad will pop up showing the user an ad 
+|Exception| 1) User does not meet any target demongraphic <br> 
 
 US "Wow" Feature 2
 As an advertiser, I want to be able to access an exclusive screen for my advertisements so that I can modify my ad and set the target audience.
