@@ -1,4 +1,4 @@
-###We will use the linear scale (1,2,3,4,5) to estimate the importance of the user story with "1" being a major story and "5" being a minor story.
+### We will use the linear scale (1,2,3,4,5) to estimate the importance of the user story with "1" being a major story and "5" being a minor story.
 
 **Project Part 4:**
 
