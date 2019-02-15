@@ -1,6 +1,6 @@
 ## We will use the linear scale (1,2,3) to estimate the importance of the user story with "1" being a major story and "3" being a minor story.
 
-###  Project Part 4:
+#  Project Part 4:
 
 Accepting  
 
@@ -131,7 +131,7 @@ As an owner, I want to receive a returned book by scanning the book ISBN code to
 **Story point: 2**   
 **Status: Not Started**
 
-### Project Part 5:
+# Project Part 5:
 
 User profile
 
