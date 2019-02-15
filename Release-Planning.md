@@ -26,7 +26,7 @@ As an owner, I want to view a list of all my books, and their descriptions, stat
 
 US 01.05.01  
 As an owner, I want to view a list of all my books, filtered by status.  
-**Story point: 2**   
+**Story point: 1**   
 **Status: Not Started**  
 
 US 01.06.01  
@@ -50,12 +50,12 @@ Searching
 
 US 03.01.01  
 As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords.  
-**Story point: 1**   
+**Story point: 2**   
 **Status: Not Started**
 
 US 03.02.01  
 As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status.  
-**Story point: 1**     
+**Story point: 2**     
 **Status: Not Started**  
 
 Requesting  
@@ -99,7 +99,7 @@ As a borrower, I want to be notified of an accepted request.
 
 US 05.04.01  
 As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username.
-**Story point: 2**   
+**Story point: 1**   
 **Status: Not Started**
 
 Borrowing   
@@ -128,7 +128,7 @@ As a borrower, I want to hand over a book I borrowed by scanning the book ISBN c
 
 US 07.02.01  
 As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.  
-**Story point: 2**   
+**Story point: 1**   
 **Status: Not Started**
 
 # Project Part 5:
