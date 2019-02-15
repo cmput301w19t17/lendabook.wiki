@@ -2,7 +2,8 @@
 
 ###  Project Part 4:
 
-Accepting
+Accepting  
+
 US 01.01.01  
 As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN).   
 **Story point: 1**   
@@ -93,7 +94,7 @@ As an owner, I want to decline a request on one of my books.
 
 US 05.03.01  
 As a borrower, I want to be notified of an accepted request.  
-**Story point: 2**   
+**Story point: 1**   
 **Status: Not Started**
 
 US 05.04.01  
@@ -101,7 +102,7 @@ As a borrower, I want to view a list of books I have requested that are accepted
 **Story point: 2**   
 **Status: Not Started**
 
-Borrowing 
+Borrowing   
 
 US 06.01.01  
 As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.  
@@ -119,6 +120,7 @@ As a borrower, I want to view a list of books I am borrowing, each book with its
 **Status: Not Started**
 
 Returning  
+
 US 07.01.01  
 As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.  
 **Story point: 1**   
@@ -126,7 +128,7 @@ As a borrower, I want to hand over a book I borrowed by scanning the book ISBN c
 
 US 07.02.01  
 As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.  
-**Story point: 1**   
+**Story point: 2**   
 **Status: Not Started**
 
 ### Project Part 5:
@@ -135,7 +137,7 @@ User profile
 
 US 02.02.01
 As an owner or borrower, I want to edit the contact information in my profile.  
-**Story point: 1**   
+**Story point: 2**   
 **Status: Not Started**  
 
 US 02.03.01  
@@ -170,7 +172,9 @@ As an owner, I want to specify a geo location on a map of where to receive a boo
 US 09.02.01  
 As a borrower, I want to view the geo location of where to receive a book I will be borrowing.  
 **Story point: 3**   
-**Status: Not Started**
+**Status: Not Started**  
+
+"Wow" Feature
 
 US "Wow" Feature 1  
 As an advertiser, I want to be able to advertise my company on your app so that the company I represent can gain more traffic.  
