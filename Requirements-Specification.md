@@ -57,6 +57,8 @@ As an owner of books, I want to delete a book from my books because I don't want
 
 
 
+
+
 US 02.01.01
 As a user of the app, I want an account with a unique username and my contact information so that my books and data is still available the next time I open the app and I don't need to re-enter it.
 
@@ -72,6 +74,8 @@ As a user of the app, I want to be able to view another user's profile so that I
 
 
 
+
+
 US 03.01.01
 As a borrower of books, I want to be able to search for available books by keyword so that I can borrow them
 
@@ -79,6 +83,8 @@ As a borrower of books, I want to be able to search for available books by keywo
 
 US 03.02.01
 As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status so that I can have a clear idea of who I'm borrowing from and insight into the book
+
+
 
 
 
@@ -102,6 +108,8 @@ As an owner, I want to view all the requests on one of my books so I can decide 
 
 
 
+
+
 US 05.01.01
 As an owner, I want to accept a request on one of my books so I can let the person who requested it know that they can get the book. (Any other requests are declined.)
 
@@ -122,6 +130,8 @@ As a borrower, I want to view a list of books I have requested that are accepted
 
 
 
+
+
 US 06.01.01
 As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed so other users know the book has been taken.
 
@@ -134,6 +144,8 @@ As a borrower, I want to receive an accepted book by scanning the book ISBN code
 
 US 06.03.01
 As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username so I know who I am borrowing it from and have detail on the book I just borrowed
+
+
 
 
 
