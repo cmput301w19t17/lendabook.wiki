@@ -53,31 +53,29 @@ As an owner of books, I want to be able to view and edit my book description so 
 
 
 US 01.07.01
-As an owner of books, I want to delete a book from my books because I don't want one of my books there anymore.
-
-
+As an owner of books, I want to delete a book from my books so that I can remove books I don't own anymore
 
 
 
 US 02.01.01
-As a user of the app, I want an account with a unique username and my contact information so that my books and data is still available the next time I open the app and I don't need to re-enter it.
+As a user of the app, I want an account with a unique username and my contact information so that my books and data are still available the next time I open the app and I don't need to re-enter it.
 
 
 
 US 02.02.01
-As a user of the app, I want to be able to edit my contact information so that I can keep my personal information up to date
+As a user of the app, I want to be able to edit my contact information so that I can keep my personal information up to date.
 
 
 
 US 02.03.01
-As a user of the app, I want to be able to view another user's profile so that I can keep up with other users
+As a user of the app, I want to be able to view another user's profile so that I can keep up with other users.
 
 
 
 
 
 US 03.01.01
-As a borrower of books, I want to be able to search for available books by keyword so that I can borrow them
+As a borrower of books, I want to be able to search for available books by keyword so that I can find someone who has the book available that I want to borrow.
 
 
 
@@ -116,17 +114,16 @@ As an owner, I want to accept a request on one of my books so I can let the pers
 
 
 US 05.02.01
-As an owner, I want to decline a request on one of my books so the user knows the book is unavailable or has been lent
+As an owner, I want to decline a request on one of my books so the requesting user knows the book is unavailable or has been lent
 
 
 
 US 05.03.01
-As a borrower, I want to be notified of an accepted request so I know that my request has been accepted 
-
+As a borrower, I want to be notified of an accepted request so I don't need to continue searching for the book and can receive the book as soon as possible.
 
 
 US 05.04.01
-As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username so I know which books I have requested (to analyze)
+As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username so I know which books I have requested (to analyze) and so that I can keep track of who I need to meet up with to receive the book I'm borrowing.
 
 
 
