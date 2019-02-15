@@ -54,7 +54,7 @@ As a user of the app(both borrower and user), I want to know which books are ava
 |Goal | Set the status of the book
 |Trigger | Requesting to borrow, borrowing, lending or returning a book
 |Precondition | The user is logged in and has books stored on the app
-|Postcondition | The books status is updated
+|Postcondition | The book's status is updated
 
 
 US 01.04.01
@@ -100,7 +100,7 @@ As an owner of books, I want to delete a book from my books because I don't want
 US 02.01.01
 As a user of the app, I want an account with a unique username and my contact information so that my books and data is still available the next time I open the app and I don't need to re-enter it.
 ---|---|
-|Use Case Name |  Create account
+|Use Case Name |  Create an account
 |Participating Actors | User
 |Goal | Create an account
 |Trigger | Clicking create account button
@@ -145,7 +145,7 @@ As a borrower, I want search results to show each book not currently accepted or
 |Participating Actors | User
 |Goal | See details about returned books from a search query
 |Trigger | Searching for a book using a keyword
-|Precondition | User searches for a book, user is signed in
+|Precondition | User searches for a book, the user is signed in
 |Postcondition | The results from the search show the book's description, the owner's username, and the current status
 
 US 04.01.01
@@ -177,6 +177,100 @@ As an owner, I want to be notified of a request to borrow my books so that other
 |Trigger | Borrower sends a request to borrow the book
 |Precondition | Owner logs in to the app
 |Postcondition | A notification pops up that a user wants to borrow the book
+
+
+US 04.04.01
+As an owner, I want to view all the requests on one of my books so I can decide which borrower I want to lend it to
+---|---|
+|Use Case Name | View Request
+|Participating Actors | Owner
+|Goal | View all the requests made for a specific book
+|Trigger | Borrower wants to borrow a book
+|Precondition | Owner has a book a borrower wants to borrow
+|Postcondition | A list of requests for a specific book are shown
+
+
+US 05.01.01
+As an owner, I want to accept a request on one of my books so I can let the person who requested it know that they can get the book. (Any other requests are declined.)
+---|---|
+|Use Case Name | Accept request
+|Participating Actors | Owner, Borrower
+|Goal | Accept a specific request from a list of borrowers who have requested the book
+|Trigger | Lender wants to accept a book borrow request
+|Precondition | Owner has requests from users who want to borrow a book
+|Postcondition | Owner accepts a request
+
+US 05.02.01
+As an owner, I want to decline a request on one of my books so the user knows the book is unavailable or has been lent
+---|---|
+|Use Case Name | Decline Request
+|Participating Actors | Book Owner
+|Goal | Decline a request from a user that has asked to borrow a book
+|Trigger | Book owner wants to decline a request on one of his/her books
+|Precondition | Owner has requests from users who want to borrow a book he/she can decline
+|Postcondition | Owner declines a request on one of his/her books
+
+
+US 05.03.01
+As a borrower, I want to be notified of an accepted request so I know that my request has been accepted 
+---|---|
+|Use Case Name | Request Accept
+|Participating Actors | Borrower
+|Goal | Get notified when my request has been accepted
+|Trigger | Borrower has a book that has been accepted
+|Precondition | Owner has accepted a request
+|Postcondition | Borrower is notified when a request is accepted
+
+
+US 05.04.01
+As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username so I know which books I have requested (to analyze)
+---|---|
+|Use Case Name | View List of Books I requested and are Accepted
+|Participating Actors | Borrower
+|Goal | Accept a specific request from a list of borrowers who have requested the book
+|Trigger | Borrower wants to view the list of books that are accepted
+|Precondition | Borrower has previously requested books and they have been accepted
+|Postcondition | Borrower views the books that have he/she has requested and were accepted by the owner
+
+
+
+
+
+US 06.01.01
+As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed so other users know the book has been taken.
+---|---|
+|Use Case Name | Hand Over Book By Scanning ISBN
+|Participating Actors | Owner, User
+|Goal | Scan the book ISBN and mark book as borrowed
+|Trigger | Owner wants to lend a book
+|Precondition | Owner has accepted book request from a user
+|Postcondition | Owner has book marked as borrowed 
+
+
+US 06.02.01
+As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it so I can assure that I can receive it.
+---|---|
+|Use Case Name | Verify Book Has Been Accepted by Scanning ISBN
+|Participating Actors | Borrower
+|Goal | Recieve accepted book by scanning the ISBN
+|Trigger | Borrower wants to receive the accepted book
+|Precondition | Borrower request has been accepted
+|Postcondition | Borrower receives accepted book by scanning the ISBN
+
+
+US 06.03.01
+As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username so I know who I am borrowing it from and have detail on the book I just borrowed
+---|---|
+|Use Case Name | View List of Books I am borrowing
+|Participating Actors | Borrower
+|Goal | View list of books I am borrowing with description of the book and the owner username
+|Trigger | Borrower wants to view the list of books they are currently borrowing
+|Precondition | Borrower has books that he/she is borrowing
+|Postcondition | Borrower can view books they're borrowing with the books description and owner's username
+
+
+
+
 
 
 
