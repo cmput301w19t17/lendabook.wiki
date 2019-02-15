@@ -159,7 +159,20 @@ As an owner, I want to receive a returned book by scanning the book ISBN code to
 
 
 
+US 08.01.01
+As an owner, I want to optionally attach a photograph to a book of mine so I can show the user the status of my book.
 
+US 08.02.01
+As an owner, I want to delete any attached photograph for a book of mine so I can update it with a new one or choose not to provide a photograph at all.
+
+US 08.03.01
+As an owner or borrower, I want to view any attached photograph for a book so I can see the status of the book and check out the latest condition it is in.
+
+US 09.01.01
+As an owner, I want to specify geolocation on a map of where to receive a book when I accept a request on the book so the user can locate the exchange place with ease.
+
+US 09.02.01
+As a borrower, I want to view the geolocation of where to receive a book I will be borrowing so I can access the location with ease and avoiding ambivalence between user and borrower.
 
 
 
