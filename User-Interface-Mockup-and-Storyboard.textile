@@ -1,4 +1,4 @@
-!https://imgur.com/a/bNigxOw(UI mock up)!
+"UI Image":https://imgur.com/a/bNigxOw
 
 Sequence of using application:
 adding an advertisement
