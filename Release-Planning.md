@@ -2,7 +2,7 @@
 
 #  Project Part 4:
 
-Accepting  
+Books  
 
 US 01.01.01  
 As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN).   
@@ -50,12 +50,12 @@ Searching
 
 US 03.01.01  
 As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords.  
-**Story point: 2**   
+**Story point: 1**   
 **Status: Not Started**
 
 US 03.02.01  
 As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status.  
-**Story point: 2**     
+**Story point: 1**     
 **Status: Not Started**  
 
 Requesting  
