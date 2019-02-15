@@ -1,13 +1,13 @@
 "UI Image":https://imgur.com/a/bNigxOw
 
-Sequence of using application:
-adding an advertisement
+*Sequence of using application:*
+_adding an advertisement_
 Login to advertiser account (1).
 See current ads (2).
 Click add ad button main screen (2).
 Enter ad information (4).
 
-requesting a book
+_requesting a book_
 Login (1).
 See summary of account on main screen (2).
 Click borrow (2).
@@ -16,7 +16,7 @@ See results and select book (9).
 ...owner accepts request... 
 See location of book pick up(15).
 
-accepting book request
+_accepting book request_
 Login (1).
 See summary of account on main screen (2).
 Click notifications (2).
@@ -26,8 +26,7 @@ Accept request (11).
 Set pick up location (14).
 Meet with borrower and hand book, confirm book is picked up (11).
 
-
-offering a book
+_offering a book_
 Login (1).
 See summary of account on main screen (2).
 Click add book (2).
@@ -35,7 +34,7 @@ Enter book name (8) or scan bar code (12).
 Select a book or click new book to add (9).
 Fill out information (13).
 
-declining book request
+_declining book request_
 Login (1).
 See summary of account on main screen (2).
 Click notifications (2).
@@ -43,6 +42,7 @@ Select a notification to reply to (10).
 See user info and book info (11).
 Decline request (11).
 
+*requirements:*
 Books
 
 US 01.01.01 on screen # 13
