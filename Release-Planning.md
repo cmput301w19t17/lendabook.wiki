@@ -17,97 +17,147 @@ As an owner or borrower, I want a book to have a status of one of: available, re
 **Story point: 1**   
 **Status: Not Started**   
 
-US 01.04.01
-As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers.
+US 01.04.01  
+As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers.  
+**Story point: 1**   
+**Status: Not Started**  
 
-US 01.05.01
-As an owner, I want to view a list of all my books, filtered by status.
+US 01.05.01  
+As an owner, I want to view a list of all my books, filtered by status.  
+**Story point: 2**   
+**Status: Not Started**  
 
-US 01.06.01
-As an owner, I want to view and edit a book description in my books.
+US 01.06.01  
+As an owner, I want to view and edit a book description in my books.  
+**Story point: 1**   
+**Status: Not Started**  
 
-US 01.07.01
-As an owner, I want to delete a book in my books.
+US 01.07.01  
+As an owner, I want to delete a book in my books.  
+**Story point: 1**   
+**Status: Not Started**  
 
-
-US 02.01.01
-As an owner or borrower, I want a profile with a unique username and my contact information.
+US 02.01.01  
+As an owner or borrower, I want a profile with a unique username and my contact information.  
+**Story point: 1**   
+**Status: Not Started**
 
 US 02.02.01
-As an owner or borrower, I want to edit the contact information in my profile.
+As an owner or borrower, I want to edit the contact information in my profile.  
+**Story point: 1**   
+**Status: Not Started**  
 
-US 02.03.01
-As an owner or borrower, I want to retrieve and show the profile of a presented username.
+US 02.03.01  
+As an owner or borrower, I want to retrieve and show the profile of a presented username.  
+**Story point: 2**   
+**Status: Not Started**
 
+US 03.01.01  
+As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords.  
+**Story point: 2**   
+**Status: Not Started**
 
-US 03.01.01
-As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords.
+US 03.02.01  
+As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status.  
+**Story point: 1**     
+**Status: Not Started**  
 
-US 03.02.01
-As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status.
+US 04.01.01  
+As a borrower, I want to request a book that is not currently accepted or borrowed.  
+**Story point: 1**   
+**Status: Not Started**  
 
+US 04.02.01  
+As a borrower, I want to view a list of books I have requested, each book with its description, and owner username.  
+**Story point: 1**   
+**Status: Not Started**  
 
-US 04.01.01
-As a borrower, I want to request a book that is not currently accepted or borrowed.
+US 04.03.01  
+As an owner, I want to be notified of a request.  
+**Story point: 1**   
+**Status: Not Started**  
 
-US 04.02.01
-As a borrower, I want to view a list of books I have requested, each book with its description, and owner username.
+US 04.04.01  
+As an owner, I want to view all the requests on one of my books.  
+**Story point: 1**   
+**Status: Not Started**  
 
-US 04.03.01
-As an owner, I want to be notified of a request.
+US 05.01.01  
+As an owner, I want to accept a request on one of my books. (Any other requests are declined.)  
+**Story point: 1**   
+**Status: Not Started**
 
-US 04.04.01
-As an owner, I want to view all the requests on one of my books.
+US 05.02.01  
+As an owner, I want to decline a request on one of my books.  
+**Story point: 1**   
+**Status: Not Started**  
 
+US 05.03.01  
+As a borrower, I want to be notified of an accepted request.  
+**Story point: 2**   
+**Status: Not Started**
 
-US 05.01.01
-As an owner, I want to accept a request on one of my books. (Any other requests are declined.)
-
-US 05.02.01
-As an owner, I want to decline a request on one of my books.
-
-US 05.03.01
-As a borrower, I want to be notified of an accepted request.
-
-US 05.04.01
+US 05.04.01  
 As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username.
+**Story point: 2**   
+**Status: Not Started**
 
+US 06.01.01  
+As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.  
+**Story point: 1**   
+**Status: Not Started**
 
-US 06.01.01
-As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.
+US 06.02.01  
+As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it.  
+**Story point: 1**   
+**Status: Not Started**
 
-US 06.02.01
-As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it.
+US 06.03.01  
+As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username.  
+**Story point: 1**   
+**Status: Not Started**
 
-US 06.03.01
-As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username. 
+US 07.01.01  
+As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.  
+**Story point: 1**   
+**Status: Not Started**  
 
+US 07.02.01  
+As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.  
+**Story point: 1**   
+**Status: Not Started**
 
-US 07.01.01
-As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.
+US 08.01.01  
+As an owner, I want to optionally attach a photograph to a book of mine.  
+**Story point: 1**   
+**Status: Not Started**
 
-US 07.02.01
-As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.
+US 08.02.01  
+As an owner, I want to delete any attached photograph for a book of mine.  
+**Story point: 1**   
+**Status: Not Started**
 
+US 08.03.01  
+As an owner or borrower, I want to view any attached photograph for a book.  
+**Story point: 1**   
+**Status: Not Started**
 
-US 08.01.01
-As an owner, I want to optionally attach a photograph to a book of mine.
+US 09.01.01  
+As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book.  
+**Story point: 1**   
+**Status: Not Started**
 
-US 08.02.01
-As an owner, I want to delete any attached photograph for a book of mine.
+US 09.02.01  
+As a borrower, I want to view the geo location of where to receive a book I will be borrowing.  
+**Story point: 1**   
+**Status: Not Started**
 
-US 08.03.01
-As an owner or borrower, I want to view any attached photograph for a book.
+US "Wow" Feature 1  
+As an advertiser, I want to be able to advertise my company on your app so that the company I represent can gain more traffic.  
+**Story point: 1**   
+**Status: Not Started**
 
-
-US 09.01.01
-As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book.
-
-US 09.02.01
-As a borrower, I want to view the geo location of where to receive a book I will be borrowing.
-
-US "Wow" Feature 1
-As an advertiser, I want to be able to advertise my company on your app so that the company I represent can gain more traffic.
-
-US "Wow" Feature 2
-As an advertiser, I want to be able to access an exclusive screen for my advertisements so that I can modify my ad and set the target audience.
+US "Wow" Feature 2  
+As an advertiser, I want to be able to access an exclusive screen for my advertisements so that I can modify my ad and set the target audience.  
+**Story point: 1**   
+**Status: Not Started**  
