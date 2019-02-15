@@ -4,10 +4,10 @@ As an advertiser, I want to be able to advertise my company on your app so that 
 |Use Case Name | Advertise Company
 |Participating Actors | Advertiser, User
 |Goal | Show an ad while the app is running
-|Trigger | Upon starting the app
-|Precondition | User starts the app
-|Postcondition | The user will see an ad as the app starts
-|Basic Flow | 1) The user starts the app <br> 2) The user will see an ad 
+|Trigger | Upon starting the app and logging in
+|Precondition | User starts the app, meets the targeted demographic
+|Postcondition | The user will see an ad as they log in
+|Basic Flow | 1) The user starts the app <br> 2) The user enters in valid login credentials and is redirected to the main page <br> 3) Upon being redirected an ad will pop up showing the user an ad 
 
 US "Wow" Feature 2
 As an advertiser, I want to be able to access an exclusive screen for my advertisements so that I can modify my ad and set the target audience.
