@@ -2,8 +2,8 @@ We will use the linear scale (1,2,3,4,5) to estimate the importance of the user 
 
 **Project Part 4:**
 
-US 01.01.01
-As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN).
+US 01.01.01  
+As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN). 
 * **Story point: 1 (Very important)**
 * **Status: Not Started**
 
