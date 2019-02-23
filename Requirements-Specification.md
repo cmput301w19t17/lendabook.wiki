@@ -1,27 +1,19 @@
 US "Wow" Feature 1
 As an advertiser, I want to be able to advertise my company on your app so that the company I represent can gain more traffic.
----|---|
-|Use Case Name | Advertise Company
-|Participating Actors | Advertiser, User
-|Goal | Show an ad while the app is running
-|Trigger | Upon starting the app and logging in
-|Precondition | User starts the app, meets the targeted demographic
-|Postcondition | The user will see an ad as they log in
-|Basic Flow | 1) The user starts the app <br> 2) The user enters in valid login credentials and is redirected to the main page <br> 3) Upon being redirected an ad will pop up showing the user an ad 
-|Exception| 3) User does not meet any target demographic <br> 
+
 
 US "Wow" Feature 2
 As an advertiser, I want to be able to access an exclusive screen for my advertisements so that I can modify my ad and set the target audience.
----|---|
-|Use Case Name | Modify Advertisement
-|Participating Actors | Advertiser
-|Goal | Edit ad
-|Trigger | Clicking on the button exclusive to advertisers only
-|Precondition | Logged in to an advertiser account
-|Postcondition | The ad will be changed according to the advertiser's need
-|Basic Flow | 1) Log in to the advertiser account <br> 2) Touch the advertiser menu button <br> 3) Edit details
 
 
+US "Wow" Feature 3
+As an advertiser, I want to choose the demographic my advertisements are displayed to so that my ad is shown to users who are likely to have interest in my product instead of users who are not.
+
+US "Wow" Feature 4
+As an advertiser, I want to be able to track statistics on my ad(number of views, clicks,etc) so that I can judge how successful it is.
+
+US "Wow" Feature 5
+As an advertiser, I want to be able to delete an ad so that users are up to date and we aren't advertising for services or products we no longer have
 
 US 01.01.01
 As an owner of books, I want to be able to store the books I own on the app so I can keep track of them and have them available for anyone who wishes to borrow them.
