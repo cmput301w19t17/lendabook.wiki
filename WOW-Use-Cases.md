@@ -18,7 +18,7 @@
 |Trigger | Clicking on the button exclusive to advertisers only to redirect to advertiser page
 |Precondition | Logged in to an advertiser account
 |Postcondition | The ad will be changed according to the advertiser's need
-|Basic Flow | 1) Log in to the advertiser account <br> 2) Touch the advertiser menu button <br> 3) Edit details <br>
+|Basic Flow | 1) Log in to the advertiser account <br> 2) Click the advertiser menu button <br> 3) Navigate to the ad listing page <br> 4) Click an ad <br> 5) Edit details
 
 
 
@@ -39,7 +39,7 @@
 |Trigger | Entering a demographic into the ad field
 |Precondition | Logged in to an advertiser account
 |Postcondition | The ad only appears to users specified
-|Basic Flow | 1) Advertiser logs in to advertiser account <br> 2) Advertiser navigates to advertiser menu <br> 3) Advertiser navigates to "Add advertisement" menu 4) Advertiser enters in desired age, gender, and/or location.
+|Basic Flow | 1) Advertiser logs in to advertiser account <br> 2) Advertiser navigates to advertiser menu <br> 3) Advertiser navigates to "Add advertisement" menu <br> 4) Advertiser enters in desired age, gender, and/or location.
 
 
 |Use Case Name | View Statistics
