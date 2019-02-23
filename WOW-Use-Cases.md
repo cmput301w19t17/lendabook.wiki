@@ -60,7 +60,7 @@
 |Postcondition | ad is deleted and will no longer be shown to users
 |Basic Flow | 1) Advertiser logs in to advertiser account <br> 2) Advertiser navigates to advertiser menu <br> 3) Advertiser navigates to current ads <br> 4) Advertiser presses delete button on ad
 
-|UC 01.06.01  | Pay for Advertisement
+|UC 01.07.01  | Pay for Advertisement
 ---|---|
 |Participating Actors | Advertiser
 |Goal | Pay for the advertisement
