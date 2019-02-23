@@ -6,7 +6,7 @@
 |Trigger | Upon starting the app and logging in
 |Precondition | User starts the app, meets the targeted demographic
 |Postcondition | The user will see an ad as they log in
-|Basic Flow | 1) The user starts the app <br> 2) The user enters in valid login credentials and is redirected to the main page <br> 3) Upon being redirected an ad will pop up showing the user an ad 
+|Basic Flow | 1) The user starts the app <br> 2) The user enters in valid login credentials and is redirected to the main page of the app <br> 3) Upon being redirected an ad will pop up showing the user an ad before showing the main page of the app
 |Exception| 3) User does not meet any target demographic <br> 
 
 
