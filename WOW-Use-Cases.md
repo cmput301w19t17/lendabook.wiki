@@ -1,5 +1,5 @@
 
-|Use Case Name | Advertise Company
+|UC 01.01.01 | Advertise Company
 ---|---|
 |Participating Actors | Advertiser, User
 |Goal | Show an ad while the app is running
@@ -11,7 +11,7 @@
 
 
 
-|Use Case Name | Modify Advertisement
+|UC 01.02.01  | Modify Advertisement
 ---|---|
 |Participating Actors | Advertiser
 |Goal | Edit ad
@@ -22,7 +22,7 @@
 
 
 
-|Use Case Name | Add Advertisement
+|UC 01.03.01 | Add Advertisement
 ---|---|
 |Participating Actors | Advertiser
 |Goal | Adding an ad
@@ -32,7 +32,7 @@
 |Basic Flow | 1) Log in to the advertiser account <br> 2) Touch the advertiser menu button <br> 3) Input picture, desired demographic, and donation amount <br> 4) Advertiser is redirected to pay site(Google Pay API) and upon completion the advertisement is added
 
 
-|Use Case Name | Choose Demographic
+|UC 01.04.01  | Choose Demographic
 ---|---|
 |Participating Actors | Advertiser
 |Goal | The ad is only shown to a certain demographic
@@ -42,7 +42,7 @@
 |Basic Flow | 1) Advertiser logs in to advertiser account <br> 2) Advertiser navigates to advertiser menu <br> 3) Advertiser navigates to "Add advertisement" menu <br> 4) Advertiser enters in desired age, gender, and/or location.
 
 
-|Use Case Name | View Statistics
+|UC 01.05.01  | View Statistics
 ---|---|
 |Participating Actors | Advertiser
 |Goal | Data on a current ad is displayed
@@ -51,7 +51,7 @@
 |Postcondition | Details such as the view count and click count are displayed
 |Basic Flow | 1) Advertiser logs in to advertiser account <br> 2) Advertiser navigates to advertiser menu <br> 3) Advertiser navigates to current ads <br> 4) Advertiser clicks an ad <br> 5) Information about the ad is displayed
 
-|Use Case Name | Delete Advertisement
+|UC 01.06.01  | Delete Advertisement
 ---|---|
 |Participating Actors | Advertiser
 |Goal | Delete an ad from currently displayed ads
