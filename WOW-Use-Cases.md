@@ -22,22 +22,46 @@
 
 
 
-|Use Case Name | Add Ad
+|Use Case Name | Add Advertisement
 ---|---|
 |Participating Actors | Advertiser
 |Goal | Adding an ad
 |Trigger | Clicking on the button exclusive to advertisers only to redirect to advertiser page
 |Precondition | Logged in to an advertiser account
 |Postcondition | The new ad is added to the list of ads available for a user to see
-|Basic Flow | 1) Log in to the advertiser account <br> 2) Touch the advertiser menu button <br> 3) Input picture, desired demographic, and donation amount <br>
+|Basic Flow | 1) Log in to the advertiser account <br> 2) Touch the advertiser menu button <br> 3) Input picture, desired demographic, and donation amount <br> 4) Advertiser is redirected to pay site(Google Pay API) and upon completion the advertisement is added
 
 
-|Use Case Name | Choose demographic
+|Use Case Name | Choose Demographic
 ---|---|
 |Participating Actors | Advertiser
 |Goal | The ad is only shown to a certain demographic
 |Trigger | Entering a demographic into the ad field
 |Precondition | Logged in to an advertiser account
 |Postcondition | The ad only appears to users specified
-|Basic Flow | 1) Advertiser logs in to advertiser account <br> 2) Advertiser navigates to advertiser menu <br> 3) Advertiser enters in desired age, gender, location
+|Basic Flow | 1) Advertiser logs in to advertiser account <br> 2) Advertiser navigates to advertiser menu <br> 3) Advertiser enters in desired age, gender, and/or location.
+
+
+|Use Case Name | View Statistics
+---|---|
+|Participating Actors | Advertiser
+|Goal | Data on a current ad is displayed
+|Trigger | Clicking on an ad
+|Precondition | Logged in to an advertiser account, has ads already being displayed
+|Postcondition | Details such as the view count and click count are displayed
+|Basic Flow | 1) Advertiser logs in to advertiser account <br> 2) Advertiser navigates to advertiser menu <br> 3) Advertiser navigates to current ads <br> 4) Advertiser clicks an ad <br> 5) Information about the ad is displayed
+
+|Use Case Name | Delete Advertisement
+---|---|
+|Participating Actors | Advertiser
+|Goal | Delete an ad from currently displayed ads
+|Trigger | Clicking delete on an ad
+|Precondition | Logged in as an advertiser, has ads already being displayed
+|Postcondition | ad is deleted and will no longer be shown to users
+|Basic Flow | 1) Advertiser logs in to advertiser account <br> 2) Advertiser navigates to advertiser menu <br> 3) Advertiser navigates to current ads <br> 4) Advertiser presses delete button on ad
+
+
+
+
+
 
