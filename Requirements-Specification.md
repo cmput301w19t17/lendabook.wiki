@@ -1,23 +1,26 @@
-US "Wow" Feature 1
+**WOW Feature**
+
+US "Wow" Feature 1 10.01.01
 As an advertiser, I want to be able to advertise my company on your app so that the company I represent can gain more traffic.
 
 
-US "Wow" Feature 2
+US "Wow" Feature 2 10.02.01
 As an advertiser, I want to be able to access an exclusive screen for my advertisements so that I can modify my ad and set the target audience.
 
 
-US "Wow" Feature 3
+US "Wow" Feature 3 10.03.01
 As an advertiser, I want to choose the demographic my advertisements are displayed to so that my ad is shown to users who are likely to have interest in my product instead of users who are not.
 
-US "Wow" Feature 4
+US "Wow" Feature 4 10.04.01
 As an advertiser, I want to be able to track statistics on my ad(number of views, clicks,etc) so that I can judge how successful it is.
 
-US "Wow" Feature 5
+US "Wow" Feature 5 10.05.01
 As an advertiser, I want to be able to delete an ad so that users are up to date and we aren't advertising for services or products we no longer have
+
+**Books**
 
 US 01.01.01
 As an owner of books, I want to be able to store the books I own on the app so I can keep track of them and have them available for anyone who wishes to borrow them.
-
 
 
 US 01.02.01
@@ -49,6 +52,7 @@ US 01.07.01
 As an owner of books, I want to delete a book from my books so that I can remove books I don't own anymore
 
 
+**User Profile**
 
 US 02.01.01
 As a user of the app, I want an account with a unique username and my contact information so that my books and data are still available the next time I open the app and I don't need to re-enter it.
@@ -64,7 +68,7 @@ US 02.03.01
 As a user of the app, I want to be able to view another user's profile so that I can keep up with other users.
 
 
-
+**Searching**
 
 
 US 03.01.01
@@ -77,7 +81,7 @@ As a borrower, I want search results to show each book not currently accepted or
 
 
 
-
+**Requesting**
 
 US 04.01.01
 As a borrower of books, I want to request a book that is not currently accepted or borrowed so that I can read it.
@@ -98,7 +102,7 @@ US 04.04.01
 As an owner, I want to view all the requests on one of my books so I can decide which borrower I want to lend it to
 
 
-
+**Accepting**
 
 
 US 05.01.01
@@ -119,7 +123,7 @@ US 05.04.01
 As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username so I know which books I have requested (to analyze) and so that I can keep track of who I need to meet up with to receive the book I'm borrowing.
 
 
-
+**Borrowing**
 
 
 US 06.01.01
@@ -136,7 +140,7 @@ US 06.03.01
 As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username so I know who I am borrowing it from and have detail on the book I just borrowed
 
 
-
+**Returning**
 
 
 US 07.01.01
@@ -147,7 +151,7 @@ As a borrower, I want to hand over a book I borrowed by scanning the book ISBN c
 US 07.02.01
 As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available so I can get my book back and decide whether to make it available for other users to borrow
 
-
+**Photographs**
 
 US 08.01.01
 As an owner, I want to optionally attach a photograph to a book of mine so I can show the user the status of my book.
@@ -157,6 +161,8 @@ As an owner, I want to delete any attached photograph for a book of mine so I ca
 
 US 08.03.01
 As an owner or borrower, I want to view any attached photograph for a book so I can see the status of the book and check out the latest condition it is in.
+
+**Location**
 
 US 09.01.01
 As an owner, I want to specify geolocation on a map of where to receive a book when I accept a request on the book so the user can locate the exchange place with ease.
