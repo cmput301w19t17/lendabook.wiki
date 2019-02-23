@@ -17,6 +17,9 @@ As an advertiser, I want to be able to track statistics on my ad(number of views
 US "Wow" Feature 5 10.05.01
 As an advertiser, I want to be able to delete an ad so that users are up to date and we aren't advertising for services or products we no longer have
 
+US "Wow" Feature 6 10.06.01
+As an advertiser, I want to be able to pay for my advertisement as I add it so my ad is immediately available for users.
+
 **Books**
 
 US 01.01.01
