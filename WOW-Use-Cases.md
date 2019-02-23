@@ -39,7 +39,7 @@
 |Trigger | Entering a demographic into the ad field
 |Precondition | Logged in to an advertiser account
 |Postcondition | The ad only appears to users specified
-|Basic Flow | 1) Advertiser logs in to advertiser account <br> 2) Advertiser navigates to advertiser menu <br> 3) Advertiser enters in desired age, gender, and/or location.
+|Basic Flow | 1) Advertiser logs in to advertiser account <br> 2) Advertiser navigates to advertiser menu <br> 3) Advertiser navigates to "Add advertisement" menu 4) Advertiser enters in desired age, gender, and/or location.
 
 
 |Use Case Name | View Statistics
