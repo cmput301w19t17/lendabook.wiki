@@ -60,6 +60,15 @@
 |Postcondition | ad is deleted and will no longer be shown to users
 |Basic Flow | 1) Advertiser logs in to advertiser account <br> 2) Advertiser navigates to advertiser menu <br> 3) Advertiser navigates to current ads <br> 4) Advertiser presses delete button on ad
 
+|UC 01.06.01  | Pay for Advertisement
+---|---|
+|Participating Actors | Advertiser
+|Goal | Pay for the advertisement
+|Trigger | Clicking the confirm button when adding a new ad
+|Precondition | Advertiser has enough money in wallet
+|Postcondition | Transaction is successful
+|Basic Flow | 1) Advertiser logs in to advertiser account <br> 2) Advertiser navigates to advertiser menu <br> 3) Advertiser navigates to add advertisement <br> 4) Advertiser enters in ad info, and upon hitting confirm is redirected to pay site <br> 5) Advertiser confirms payment and is brought back to the app with the ad ready to be displayed to users
+
 
 
 
