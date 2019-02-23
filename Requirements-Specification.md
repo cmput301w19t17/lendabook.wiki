@@ -1,23 +1,23 @@
 **WOW Feature**
 
-US "Wow" Feature 1 10.01.01
+US "Wow" Feature 10.01.01
 As an advertiser, I want to be able to advertise my company on your app so that the company I represent can gain more traffic.
 
 
-US "Wow" Feature 2 10.02.01
+US "Wow" Feature 10.02.01
 As an advertiser, I want to be able to access an exclusive screen for my advertisements so that I can modify my ad and set the target audience.
 
 
-US "Wow" Feature 3 10.03.01
+US "Wow" Feature 10.03.01
 As an advertiser, I want to choose the demographic my advertisements are displayed to so that my ad is shown to users who are likely to have interest in my product instead of users who are not.
 
-US "Wow" Feature 4 10.04.01
+US "Wow" Feature 10.04.01
 As an advertiser, I want to be able to track statistics on my ad(number of views, clicks,etc) so that I can judge how successful it is.
 
-US "Wow" Feature 5 10.05.01
+US "Wow" Feature 10.05.01
 As an advertiser, I want to be able to delete an ad so that users are up to date and we aren't advertising for services or products we no longer have
 
-US "Wow" Feature 6 10.06.01
+US "Wow" Feature 10.06.01
 As an advertiser, I want to be able to pay for my advertisement as I add it so my ad is immediately available for users.
 
 **Books**
