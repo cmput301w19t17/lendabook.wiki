@@ -12,7 +12,7 @@ Vinny - organization, use cases, Wow use cards
 Abene - Use cases 
 Oleg - Release planning
 
-UML:
+UML: Discussed during a meeting on Thursday, Feb 21st at 1pm.
 Design - mutual
 Diagram - primarily Chris/Vinny with inputs from others.
 
