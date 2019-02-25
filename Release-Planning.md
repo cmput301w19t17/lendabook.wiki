@@ -1,5 +1,24 @@
 ## We will use the linear scale (1,2,3) to estimate the importance of the user story with "1" being a major story and "3" being a minor story.
 
+[Schedule](https://docs.google.com/spreadsheets/d/18tnHY3092gG19dewvFfZKEkq12yNufJIl2L2NQkL_bs/edit?usp=sharing)
+
+Completed rough wireframing of project. Start by implementing the login screen.
+Wireframing: 
+Design - mutual
+Diagram - Chris
+
+Wiki Organization:
+Vinny - organization, use cases, Wow use cards
+Abene - Use cases 
+Oleg - Release planning
+
+UML:
+Design - mutual
+Diagram - primarily Chris/Vinny with inputs from others.
+
+Coding:
+We will break it down during the next meeting on Wed, feb 27th. 
+
 #  Project Part 4:
 
 Books  
