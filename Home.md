@@ -8,7 +8,7 @@ The Team:
 
 [Schedule](https://docs.google.com/spreadsheets/d/18tnHY3092gG19dewvFfZKEkq12yNufJIl2L2NQkL_bs/edit?usp=sharing)  
 
-Addressing TA feedback:
+## Addressing TA feedback:
 A. Team members names missing in copyright notice
 
 B. Add more information to release planning. What test cases need to be written for each user story. What back-end (coding, wireframing) and front-end (UI) effort is required. Abstractly define how the responsibility will be divided.
@@ -21,6 +21,6 @@ C. Issues in use cases
 
 D. UI Scenarios incomplete. Navigations between UIs missing.
 
-# Weekly meeting:  
+## Weekly meeting:  
 * Week of Feb 18th: Thursday, Feb 21st at 1pm [Discussed UML Diagram]  
 * Week of Feb 25th:
