@@ -5,3 +5,5 @@ The Team:
 * Oleg Krushelnytskyy [oleg]
 * Chris Baker [cjbaker]
 * Abene []
+
+[Schedule](https://docs.google.com/spreadsheets/d/18tnHY3092gG19dewvFfZKEkq12yNufJIl2L2NQkL_bs/edit?usp=sharing)
