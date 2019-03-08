@@ -9,6 +9,7 @@ The Team:
 [Schedule](https://docs.google.com/spreadsheets/d/18tnHY3092gG19dewvFfZKEkq12yNufJIl2L2NQkL_bs/edit?usp=sharing)  
 
 ## Addressing TA feedback:
+### Part 2 Feedback:
 A. Team members names missing in copyright notice   **[ADDRESSED]**  
 
 B. Add more information to release planning.  **[ADDRESSED]**   
@@ -21,6 +22,15 @@ C. Issues in use cases  **[ADDRESSED]**
 3. A lot of use cases missing e.g. how will the advertiser add an ad, On what conditions will the ad show up? What choices/preferences/usages derive the ad category to show up? how will the advertiser select target audience and interests to target market? how will the advertiser pay for ads? how will the advertiser gain insights on ads about how many people viewed or clicked on his paid promotions etc?  
 
 D. UI Scenarios incomplete. Navigations between UI's missing.   **[ADDRESSED]**  
+
+### Part 3 Feedback:  
+* A lot of concepts missing. e.g. Behavioral code is not there. Only model/structural classes are available
+* No key abstractions identified in the form of abstract classes or interfaces
+* Separation of concerns can't be identified without behavioral information
+* Borrowing information totally missing
+* WOW factor classes missing for advertisement (Note that your WOW factor was dropped after this deliverable)
+* Back-end classes missing which interact with database
+* UI classes missing
 
 ## Weekly meeting:  
 * Week of Feb 18th: Thursday, Feb 21st at 1pm [Discussed UML Diagram]  
