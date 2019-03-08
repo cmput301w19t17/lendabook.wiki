@@ -36,3 +36,4 @@ D. UI Scenarios incomplete. Navigations between UI's missing.   **[ADDRESSED]**
 * Week of Feb 18th: Thursday, Feb 21st at 1pm [Discussed UML Diagram]  
 * Week of Feb 25th: Thursday, Feb 28th at 1pm [Divided up the work]  
 * Week of March 4th: Monday, March 4th at 9am. [Organized github project and branches; discussed our progress on work]  
+* Week of March 4th: Friday, March 8th at 9am. [Decided what we want to get finished as a deliverable to part 4 and split up the work, planned the timeline for finishing the work allotted to part 4 on time]  
