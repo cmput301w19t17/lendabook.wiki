@@ -26,7 +26,7 @@ Books
 US 01.01.01  
 As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN).   
 **Story point: 1**   
-**Status: Not Started**
+**Status: Complete**
 
 US 01.02.01  
 As an owner, I want the book description by scanning it off the book (at least the ISBN).  
@@ -36,34 +36,34 @@ As an owner, I want the book description by scanning it off the book (at least t
 US 01.03.01  
 As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed.  
 **Story point: 1**   
-**Status: Not Started**   
+**Status: Complete**   
 
 US 01.04.01  
 As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers.  
 **Story point: 1**   
-**Status: Not Started**  
+**Status: Complete**  
 
 US 01.05.01  
 As an owner, I want to view a list of all my books, filtered by status.  
 **Story point: 1**   
-**Status: Not Started**  
+**Status: Complete**  
 
 US 01.06.01  
 As an owner, I want to view and edit a book description in my books.  
 **Story point: 1**   
-**Status: Not Started**  
+**Status: Complete**  
 
 US 01.07.01  
 As an owner, I want to delete a book in my books.  
 **Story point: 1**   
-**Status: Not Started**  
+**Status: Complete**  
 
 User profile  
 
 US 02.01.01  
 As an owner or borrower, I want a profile with a unique username and my contact information.  
 **Story point: 2**   
-**Status: Not Started**
+**Status: Complete**
 
 Searching  
 
@@ -157,7 +157,7 @@ User profile
 US 02.02.01
 As an owner or borrower, I want to edit the contact information in my profile.  
 **Story point: 2**   
-**Status: Not Started**  
+**Status: Completed**  
 
 US 02.03.01  
 As an owner or borrower, I want to retrieve and show the profile of a presented username.  
