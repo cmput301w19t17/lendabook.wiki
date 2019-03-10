@@ -87,7 +87,7 @@ As a borrower, I want to request a book that is not currently accepted or borrow
 US 04.02.01  
 As a borrower, I want to view a list of books I have requested, each book with its description, and owner username.  
 **Story point: 1**   
-**Status: Not Started**  
+**Status: Complete**  
 
 US 04.03.01  
 As an owner, I want to be notified of a request.  
@@ -119,7 +119,7 @@ As a borrower, I want to be notified of an accepted request.
 US 05.04.01  
 As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username.
 **Story point: 1**   
-**Status: Not Started**
+**Status: Complete**
 
 Borrowing   
 
@@ -136,7 +136,7 @@ As a borrower, I want to receive an accepted book by scanning the book ISBN code
 US 06.03.01  
 As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username.  
 **Story point: 1**   
-**Status: Not Started**
+**Status: Complete**
 
 Returning  
 
