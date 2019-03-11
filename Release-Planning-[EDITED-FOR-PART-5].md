@@ -82,7 +82,7 @@ As a borrower, I want to view a list of books I have requested, each book with i
 ### Accepting    
 
 US 05.04.01  
-As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username.
+As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username.  
 **Story point: 1**   
 **Status: Complete**
 
