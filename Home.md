@@ -24,13 +24,13 @@ C. Issues in use cases  **[ADDRESSED]**
 D. UI Scenarios incomplete. Navigations between UI's missing.   **[ADDRESSED]**  
 
 ### Part 3 Feedback:  
-* A lot of concepts missing. e.g. Behavioral code is not there. Only model/structural classes are available
-* No key abstractions identified in the form of abstract classes or interfaces
-* Separation of concerns can't be identified without behavioral information
-* Borrowing information totally missing
-* WOW factor classes missing for advertisement (Note that your WOW factor was dropped after this deliverable)
-* Back-end classes missing which interact with database
-* UI classes missing
+* A lot of concepts missing. e.g. Behavioral code is not there. Only model/structural classes are available    **[ADDRESSED]**  
+* No key abstractions identified in the form of abstract classes or interfaces    **[ADDRESSED]**  
+* Separation of concerns can't be identified without behavioral information    **[ADDRESSED]**  
+* Borrowing information totally missing    **[ADDRESSED]**  
+* WOW factor classes missing for advertisement (Note that your WOW factor was dropped after this deliverable)    **[ADDRESSED]**  
+* Back-end classes missing which interact with database    **[ADDRESSED]**  
+* UI classes missing    **[ADDRESSED]**  
 
 ## Weekly meeting:  
 * Week of Feb 18th: Thursday, Feb 21st at 1pm [Discussed UML Diagram]  
