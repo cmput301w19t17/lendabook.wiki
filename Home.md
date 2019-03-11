@@ -32,6 +32,8 @@ D. UI Scenarios incomplete. Navigations between UI's missing.   **[ADDRESSED]**
 * Back-end classes missing which interact with database    **[ADDRESSED]**  
 * UI classes missing    **[ADDRESSED]**  
 
+### EDIT THE RELEASE PLANNING AT THE END OF PART 4    **[ADDRESSED]**  
+
 ## Weekly meeting:  
 * Week of Feb 18th: Thursday, Feb 21st at 1pm [Discussed UML Diagram]  
 * Week of Feb 25th: Thursday, Feb 28th at 1pm [Divided up the work]  
