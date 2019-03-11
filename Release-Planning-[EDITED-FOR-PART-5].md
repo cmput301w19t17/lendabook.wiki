@@ -65,7 +65,42 @@ User profile
 US 02.01.01  
 As an owner or borrower, I want a profile with a unique username and my contact information.  
 **Story point: 2**   
+**Status: Complete**  
+
+US 02.02.01
+As an owner or borrower, I want to edit the contact information in my profile.  
+**Story point: 2**   
+**Status: Completed**  
+
+Requesting   
+
+US 04.02.01  
+As a borrower, I want to view a list of books I have requested, each book with its description, and owner username.  
+**Story point: 1**   
+**Status: Complete**   
+
+Accepting    
+
+US 05.04.01  
+As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username.
+**Story point: 1**   
 **Status: Complete**
+
+Borrowing   
+
+US 06.03.01  
+As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username.  
+**Story point: 1**   
+**Status: Complete**
+
+Photographs  
+
+US 08.01.01  
+As an owner, I want to optionally attach a photograph to a book of mine.  
+**Story point: 3**   
+**Status: Complete**  
+
+# Project Part 5:  
 
 Searching  
 
@@ -77,28 +112,6 @@ As a borrower, I want to specify a set of keywords, and search for all books tha
 US 03.02.01  
 As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status.  
 **Story point: 1**     
-**Status: Not Started**  
-
-Requesting  
-
-US 04.01.01  
-As a borrower, I want to request a book that is not currently accepted or borrowed.  
-**Story point: 1**   
-**Status: Not Started**  
-
-US 04.02.01  
-As a borrower, I want to view a list of books I have requested, each book with its description, and owner username.  
-**Story point: 1**   
-**Status: Complete**  
-
-US 04.03.01  
-As an owner, I want to be notified of a request.  
-**Story point: 1**   
-**Status: Not Started**  
-
-US 04.04.01  
-As an owner, I want to view all the requests on one of my books.  
-**Story point: 1**   
 **Status: Not Started**  
 
 Accepting  
@@ -116,12 +129,31 @@ As an owner, I want to decline a request on one of my books.
 US 05.03.01  
 As a borrower, I want to be notified of an accepted request.  
 **Story point: 1**   
-**Status: Not Started**
+**Status: Not Started**  
 
-US 05.04.01  
-As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username.
+User Profile  
+
+US 02.03.01  
+As an owner or borrower, I want to retrieve and show the profile of a presented username.  
+**Story point: 2**   
+**Status: Not Started**  
+
+Requesting  
+
+US 04.01.01  
+As a borrower, I want to request a book that is not currently accepted or borrowed.  
 **Story point: 1**   
-**Status: Complete**
+**Status: Not Started**  
+
+US 04.03.01  
+As an owner, I want to be notified of a request.  
+**Story point: 1**   
+**Status: Not Started**  
+
+US 04.04.01  
+As an owner, I want to view all the requests on one of my books.  
+**Story point: 1**   
+**Status: Not Started**  
 
 Borrowing   
 
@@ -133,12 +165,7 @@ As an owner, I want to hand over a book by scanning the book ISBN code and denot
 US 06.02.01  
 As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it.  
 **Story point: 1**   
-**Status: Not Started**
-
-US 06.03.01  
-As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username.  
-**Story point: 1**   
-**Status: Complete**
+**Status: Not Started**  
 
 Returning  
 
@@ -152,26 +179,12 @@ As an owner, I want to receive a returned book by scanning the book ISBN code to
 **Story point: 1**   
 **Status: Not Started**
 
-# Project Part 5:
-
-User profile
-
-US 02.02.01
-As an owner or borrower, I want to edit the contact information in my profile.  
-**Story point: 2**   
-**Status: Completed**  
-
-US 02.03.01  
-As an owner or borrower, I want to retrieve and show the profile of a presented username.  
-**Story point: 2**   
-**Status: Not Started**
-
 Photographs  
 
 US 08.01.01  
 As an owner, I want to optionally attach a photograph to a book of mine.  
 **Story point: 3**   
-**Status: Not Started**
+**Status: Complete**
 
 US 08.02.01  
 As an owner, I want to delete any attached photograph for a book of mine.  
