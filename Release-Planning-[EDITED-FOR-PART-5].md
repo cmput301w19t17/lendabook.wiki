@@ -8,16 +8,18 @@ Design - mutual
 Diagram - Chris
 
 Wiki Organization:
-Vinny - organization, use cases, Wow use cards
-Abene - Use cases 
-Oleg - Release planning
+Oleg - Main page, Release planning, Schedule
+Chris - Everything else
 
-UML: Discussed during a meeting on Thursday, Feb 21st at 1pm.
-Design - mutual
-Diagram - primarily Chris/Vinny with inputs from others.
+UML: Edited based on the feedback from part 3.
+Design: Design edited by feedback from group. belachew is in charge of design and coders work around him with feedback.
+Diagram - primarily Chris with inputs from others.
 
 Coding:
-We will break it down during the next meeting on Wed, feb 27th. 
+oleg - Firebase setup, Register, Login and User Profile.
+kostin - ISBN scanner and Books
+belachew - UI and photographs
+cjbaker - Feedback from part 3 and unit/implementation testing
 
 #  Project Part 4:
 
@@ -31,7 +33,7 @@ As an owner, I want to add a book in my books, each denoted with a clear, suitab
 US 01.02.01  
 As an owner, I want the book description by scanning it off the book (at least the ISBN).  
 **Story point: 1**   
-**Status: Not Started**  
+**Status: Complete**  
 
 US 01.03.01  
 As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed.  
