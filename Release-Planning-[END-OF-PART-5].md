@@ -102,6 +102,87 @@ As an owner, I want to optionally attach a photograph to a book of mine.
 
 # Project Part 5:  
 
+### Searching  
+
+US 03.01.01  
+As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords.  
+**Story point: 1**   
+**Status: COMPLETED buy different from specs**
+
+US 03.02.01  
+As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status.  
+**Story point: 1**     
+**Status: COMPLETED**  
+
+### Accepting  
+
+US 05.01.01  
+As an owner, I want to accept a request on one of my books. (Any other requests are declined.)  
+**Story point: 1**   
+**Status: COMPLETED**
+
+US 05.02.01  
+As an owner, I want to decline a request on one of my books.  
+**Story point: 1**   
+**Status: COMPLETED**  
+
+### Requesting  
+
+US 04.01.01  
+As a borrower, I want to request a book that is not currently accepted or borrowed.  
+**Story point: 1**   
+**Status: COMPLETED**  
+
+### Borrowing   
+
+US 06.01.01  
+As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.  
+**Story point: 1**   
+**Status: COMPLETED**
+
+US 06.02.01  
+As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it.  
+**Story point: 1**   
+**Status: COMPLETED**  
+
+### Returning  
+
+US 07.01.01  
+As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.  
+**Story point: 1**   
+**Status: COMPLETED**  
+
+US 07.02.01  
+As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.  
+**Story point: 1**   
+**Status: COMPLETED**
+
+### Photographs  
+
+US 08.02.01  
+As an owner, I want to delete any attached photograph for a book of mine.  
+**Story point: 3**   
+**Status: COMPLETED**
+
+US 08.03.01  
+As an owner or borrower, I want to view any attached photograph for a book.  
+**Story point: 3**   
+**Status: COMPLETED**
+
+### Location
+
+US 09.01.01  
+As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book.  
+**Story point: 3**   
+**Status: COMPLETED**
+
+US 09.02.01  
+As a borrower, I want to view the geo location of where to receive a book I will be borrowing.  
+**Story point: 3**   
+**Status: COMPLETED**  
+
+# NOT FULLY COMPLETED IN PART 5:  
+
 ### User Profile  
 
 US 02.03.01  
@@ -109,29 +190,7 @@ As an owner or borrower, I want to retrieve and show the profile of a presented 
 **Story point: 2**   
 **Status: In Progress**  
 
-### Searching  
-
-US 03.01.01  
-As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords.  
-**Story point: 1**   
-**Status: In Progress**
-
-US 03.02.01  
-As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status.  
-**Story point: 1**     
-**Status: In Progress**  
-
 ### Accepting  
-
-US 05.01.01  
-As an owner, I want to accept a request on one of my books. (Any other requests are declined.)  
-**Story point: 1**   
-**Status: In Progress**
-
-US 05.02.01  
-As an owner, I want to decline a request on one of my books.  
-**Story point: 1**   
-**Status: In Progress**  
 
 US 05.03.01  
 As a borrower, I want to be notified of an accepted request.  
@@ -139,11 +198,6 @@ As a borrower, I want to be notified of an accepted request.
 **Status: In Progress**  
 
 ### Requesting  
-
-US 04.01.01  
-As a borrower, I want to request a book that is not currently accepted or borrowed.  
-**Story point: 1**   
-**Status: In Progress**  
 
 US 04.03.01  
 As an owner, I want to be notified of a request.  
@@ -154,53 +208,5 @@ US 04.04.01
 As an owner, I want to view all the requests on one of my books.  
 **Story point: 1**   
 **Status: In Progress**  
-
-### Borrowing   
-
-US 06.01.01  
-As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.  
-**Story point: 1**   
-**Status: In Progress**
-
-US 06.02.01  
-As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it.  
-**Story point: 1**   
-**Status: In Progress**  
-
-### Returning  
-
-US 07.01.01  
-As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.  
-**Story point: 1**   
-**Status: Not Started**  
-
-US 07.02.01  
-As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.  
-**Story point: 1**   
-**Status: Not Started**
-
-### Photographs  
-
-US 08.02.01  
-As an owner, I want to delete any attached photograph for a book of mine.  
-**Story point: 3**   
-**Status: In Progress**
-
-US 08.03.01  
-As an owner or borrower, I want to view any attached photograph for a book.  
-**Story point: 3**   
-**Status: In Progress**
-
-### Location
-
-US 09.01.01  
-As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book.  
-**Story point: 3**   
-**Status: Not Started**
-
-US 09.02.01  
-As a borrower, I want to view the geo location of where to receive a book I will be borrowing.  
-**Story point: 3**   
-**Status: Not Started**  
 
 ### WOW FEATURE DROPPED
