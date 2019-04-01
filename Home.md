@@ -1,5 +1,7 @@
 Welcome to the lendabook wiki!
 
+[Promotional Video](https://youtu.be/iR1H2QMMJfs)
+
 The Team:
 * Peter Kostin [kostin]
 * Oleg Krushelnytskyy [oleg]
